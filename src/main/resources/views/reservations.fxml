@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" spacing="15"
+      fx:controller="client.gui.controllers.ReservationController">
+
+    <Label text="My Reservations"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+
+    <TableView fx:id="reservationTable">
+        <columns>
+            <TableColumn text="Car"/>
+            <TableColumn text="From"/>
+            <TableColumn text="To"/>
+            <TableColumn text="Status"/>
+        </columns>
+    </TableView>
+
+</VBox>

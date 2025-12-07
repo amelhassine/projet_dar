@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" spacing="15"
+      fx:controller="client.gui.controllers.CarListController">
+
+    <Label text="Available Cars"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;" />
+
+    <FlowPane fx:id="carContainer" hgap="15" vgap="15" prefWrapLength="600"/>
+
+</VBox>

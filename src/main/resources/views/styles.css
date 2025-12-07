@@ -1,0 +1,15 @@
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.menu-button {
+    -fx-background-color: #2D6CDF;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-background-radius: 10;
+    -fx-padding: 10 15 10 15;
+}
+
+.menu-button:hover {
+    -fx-background-color: #1E5AD0;
+}
